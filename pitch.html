@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five ideas for 2027 · DAB air service in 3D</title>
+<meta name="claude:search" content="A pitch list for Daytona Beach airport: five air service development opportunities, each with evidence numbers that count up, who to pitch, and what data is still needed, plus a timeline of route changes from 2023 to 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="wrap mast-in">
+  <a class="logo-slot" id="logo" href="index.html" aria-label="Daytona Beach air service, home"><span class="wordmark"><b>DAB</b><span>Daytona Beach<small>International Airport</small></span></span></a>
+  <nav class="views" aria-label="Pages"><a href="index.html">The map</a><a href="routes.html">Route health</a><a href="pitch.html" aria-current="page">Ideas for 2027</a></nav>
+  <span class="clock" id="clock" aria-live="off"></span><span class="byline">by <a href="https://www.linkedin.com/in/manvi-sharma01">Manvi Sharma</a></span>
+</div></header>
+<div class="ticker" id="ticker" role="marquee" aria-label="Recent air service news at Daytona Beach"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="jet" viewBox="0 0 60 30"><path d="M4 16h40l10-3c2-.5 3 .5 2 1.5L50 17H8z" fill="currentColor"/><path d="M22 16 34 4h4l-6 12zM22 17l10 9h4l-5-9zM6 16l-3-8h3l5 8z" fill="currentColor"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5" width="3.6" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.9" y="5" width="3.6" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.5 6 8.5 12l6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.2 20.5 12 14l-5.5-1-1.8 2.2H3.2l1.1-3.7L3.2 7.8h1.5L6.5 10l5.5-1L10.2 2.5h2.1L16.4 9h3.4c1 0 1.9.7 1.9 1.6v1.8c0 .9-.9 1.6-1.9 1.6h-3.4l-4.1 6.5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.5 3.5h3.2l1.6 4.3-2.1 1.4a11.5 11.5 0 0 0 6.6 6.6l1.4-2.1 4.3 1.6v3.2a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3.5 5.6a2 2 0 0 1 2-2.1z"/></symbol>
+</svg>
+<div class="backdrop" id="backdrop" aria-hidden="true"><video class="bgv" src="video/bg-sunset.mp4" poster="video/bg-sunset.jpg" autoplay muted loop playsinline preload="auto"></video></div>
+<div class="wrap" style="position:relative">
+<span class="bgcred">Footage: Brandon’s Travel Guides</span>
+<header class="hero">
+  <h1 class="ttl"><span>Five ideas for <em>2027</em></span></h1>
+  <h2 class="lede">Five conversations Daytona Beach could have with airlines next year, <b>each with the numbers to back it up</b></h2>
+  <p class="dek">They’re ordered by what they’re worth to the airport. Each one says who to call, which numbers to bring, and what extra data would make the case even stronger.</p>
+</header>
+<section class="band" style="padding-bottom:0">
+  <div class="card vid">
+    <div class="vbox"><video autoplay muted loop playsinline preload="auto" poster="video/dab-2027-poster.jpg" aria-label="30-second film of the five ideas for 2027 on the 3D map"><source src="video/dab-2027.mp4" type="video/mp4"></video></div>
+    <div><h2>The five ideas in thirty seconds</h2><p class="sub">Each idea flies the routes it’s about: the lost New York flights, Breeze’s four shaky routes, Avelo’s two, the spring rush to Atlanta and Charlotte, and the drive to Orlando. It works without sound.</p></div>
+  </div>
+</section>
+<section class="pitches band" id="pitches"></section>
+<section class="band" style="padding-top:4px">
+  <div class="card"><h2>How we got here</h2><p class="sub">Daytona’s route news from 2023 to 2027, from airline announcements and local reporting. Red means a route was lost.</p></div>
+  <div class="tl" id="tl"></div>
+</section>
+<section class="band two">
+  <div class="card needbox"><h2>What airlines will ask next</h2><p class="sub">These ideas are built on how many people fly and when. Before saying yes, an airline will want to see:</p>
+    <ul>
+      <li><b>How full the planes are</b>, route by route and month by month. The seat counts are free from the U.S. DOT.</li>
+      <li><b>What people pay and where they’re really going</b>, including trips that connect in Atlanta or Charlotte. A free 10% sample of tickets covers this.</li>
+      <li><b>How many locals drive to Orlando or Sanford</b> instead. This needs paid ticket data by home ZIP code, or a local survey.</li>
+      <li><b>What the airport can offer</b>: fee waivers and marketing money to help a new route get going.</li>
+    </ul></div>
+  <div class="card"><h2>About the numbers</h2><p class="sub">Passenger counts are people flying out of DAB (one direction only), from U.S. DOT T-100 data as published by DWU Consulting. The latest month is August 2026.</p>
+    <ul class="signs">
+      <li><b>2025</b><span>Full-year totals and shares use 2025, the latest complete year.</span></li>
+      <li><b>2026</b><span>“January to August 2026” is compared with the same eight months of 2025.</span></li>
+      <li><b>i</b><span>Route news was checked on December 7, 2026. A route that’s on sale can still be cut before it flies.</span></li>
+    </ul></div>
+</section>
+<footer class="wrap" style="padding-left:0;padding-right:0">
+  <p>Made by Manvi Sharma as an independent look at air service at Daytona Beach International Airport (DAB). Not affiliated with or endorsed by the airport or any airline. These are ideas drawn from public data, not the airport’s plans. Photos from Wikimedia Commons.</p>
+  <details><summary>Sources</summary><ul class="src" id="srcs"></ul></details>
+  <details><summary>Photo credits</summary><ul class="src" id="phc"></ul></details>
+  <details><summary>Idea photo credits (Wikimedia Commons)</summary><ul class="src" id="ipc"></ul></details>
+</footer>
+</div>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script>
+// real Daytona video behind the title, the news ticker and the local clock
+(() => { const U = window.DU; U.ticker(document.getElementById('ticker')); U.clock(document.getElementById('clock')); })();
+</script>
+<script>
+(() => {
+  const U = window.DU, D = U.D, K = D.kpi, nf = U.nf, esc = U.esc;
+  const car = (c) => D.carriers.find((x) => x.code === c);
+  const B6 = car('B6'), MX = car('MX');
+  document.getElementById('phc').innerHTML = U.credits();
+  // five real photos per idea from Wikimedia Commons, stored with the site, changing every 3 seconds (credited at the bottom of the page)
+  const IP = [[{"src": "img/ideas/i1-1.jpg", "page": "https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken%2C_NJ.jpg", "by": "Dmitry Avdeev", "lic": "CC BY-SA 3.0", "alt": "Manhattan at night from Weehawken"}, {"src": "img/ideas/i1-2.jpg", "page": "https://commons.wikimedia.org/wiki/File:Intrepid_and_west_side_Manhattan_skyline_NY1.jpg", "by": "Acroterion", "lic": "CC BY-SA 4.0", "alt": "Midtown Manhattan and the Intrepid"}, {"src": "img/ideas/i1-3.jpg", "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg", "by": "Christian David", "lic": "CC BY-SA 4.0", "alt": "Brooklyn Bridge and Lower Manhattan"}, {"src": "img/ideas/i1-4.jpg", "page": "https://commons.wikimedia.org/wiki/File:Boston_skyline_from_South_Boston_November_2015.jpg", "by": "King of Hearts", "lic": "CC BY-SA 4.0", "alt": "Boston from South Boston"}, {"src": "img/ideas/i1-5.jpg", "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Downtown_Boston_20240702.jpg", "by": "Nkon21", "lic": "CC BY 4.0", "alt": "Downtown Boston"}], [{"src": "img/ideas/i2-1.jpg", "page": "https://commons.wikimedia.org/wiki/File:Airbus_A220-371_%28N213BZ%2C_cn_55156%29_%282-3-2024%29.jpg", "by": "ZLEA", "lic": "CC BY-SA 4.0", "alt": "Breeze Airbus A220 in flight"}, {"src": "img/ideas/i2-2.jpg", "page": "https://commons.wikimedia.org/wiki/File:Airbus_A220-371_%28N218BZ%2C_cn_55184%29_%281-26-2025%29.jpg", "by": "ZLEA", "lic": "CC BY-SA 4.0", "alt": "Breeze A220 on the runway"}, {"src": "img/ideas/i2-3.jpg", "page": "https://commons.wikimedia.org/wiki/File:Airbus_A220-371_%28N208BZ%2C_cn_55148%29_%2812-4-2025%29.jpg", "by": "ZLEA", "lic": "CC BY-SA 4.0", "alt": "Breeze A220 by the control tower"}, {"src": "img/ideas/i2-4.jpg", "page": "https://commons.wikimedia.org/wiki/File:Airbus_A220-300_-_Breeze_Airways_-_N256BZ.jpg", "by": "Oleg Yunakov", "lic": "CC BY-SA 4.0", "alt": "Breeze A220 taxiing"}, {"src": "img/ideas/i2-5.jpg", "page": "https://commons.wikimedia.org/wiki/File:Airbus_A220-371_%28N217BZ%2C_cn_55178%29_%282-9-2026%29.jpg", "by": "ZLEA", "lic": "CC BY-SA 4.0", "alt": "Breeze A220 climbing out"}], [{"src": "img/ideas/i3-1.jpg", "page": "https://commons.wikimedia.org/wiki/File:Avelo_Airlines_B737-800_%28N803XT%29_%40_BUR%2C_May_2021.jpg", "by": "OrangeRye", "lic": "CC BY-SA 4.0", "alt": "Avelo Boeing 737 at the gate"}, {"src": "img/ideas/i3-2.jpg", "page": "https://commons.wikimedia.org/wiki/File:Avelo_Airlines_N706VL_Boeing_737-752_at_New_Haven_Tweed_Airport_%2853833592708%29.jpg", "by": "Ethan Long", "lic": "CC BY-SA 2.0", "alt": "Avelo 737 at New Haven"}, {"src": "img/ideas/i3-3.jpg", "page": "https://commons.wikimedia.org/wiki/File:Avelo_Boeing_737-700_N707VL_BWI_MD1.jpg", "by": "Acroterion", "lic": "CC BY-SA 4.0", "alt": "Avelo 737 climbing"}, {"src": "img/ideas/i3-4.jpg", "page": "https://commons.wikimedia.org/wiki/File:Avelo_Boeing_737-800_N804VL_BWI_MD3.jpg", "by": "Acroterion", "lic": "CC BY-SA 4.0", "alt": "Avelo 737 from below"}, {"src": "img/ideas/i3-5.jpg", "page": "https://commons.wikimedia.org/wiki/File:Avelo_Boeing_737-800_N815VL_BWI_MD1.jpg", "by": "Acroterion", "lic": "CC BY-SA 4.0", "alt": "Avelo 737 on the ground"}], [{"src": "img/ideas/i4-1.jpg", "page": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A321_N123DW_departing_Boston_November_2025.jpg", "by": "4300streetcar", "lic": "CC BY 4.0", "alt": "Delta Airbus A321 departing"}, {"src": "img/ideas/i4-2.jpg", "page": "https://commons.wikimedia.org/wiki/File:DeltaN820DN-B739-TaxiATL-May2017_%2834448994970%29.jpg", "by": "formulanone", "lic": "CC BY-SA 2.0", "alt": "Delta Boeing 737-900 taxiing at Atlanta"}, {"src": "img/ideas/i4-3.jpg", "page": "https://commons.wikimedia.org/wiki/File:American_Boeing_737-800_N923NN_DCA_VA1.jpg", "by": "Acroterion", "lic": "CC BY-SA 4.0", "alt": "American Boeing 737"}, {"src": "img/ideas/i4-4.jpg", "page": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_737-800_N935AN_-_02.jpg", "by": "Oleg Yunakov", "lic": "CC BY-SA 4.0", "alt": "American 737 on the runway"}, {"src": "img/ideas/i4-5.jpg", "page": "https://commons.wikimedia.org/wiki/File:Boeing_737-800_-_American_Airlines_-_N898NN.jpg", "by": "Oleg Yunakov", "lic": "CC BY-SA 4.0", "alt": "American 737 at the gate"}], [{"src": "img/ideas/i5-1.jpg", "page": "https://commons.wikimedia.org/wiki/File:Orlando_International_Airport_Intermodal_Terminal_%2838507005146%29.jpg", "by": "elisfkc", "lic": "CC BY-SA 2.0", "alt": "Orlando International's train station"}, {"src": "img/ideas/i5-2.jpg", "page": "https://commons.wikimedia.org/wiki/File:Orlando_International_Airport_Intermodal_Terminal_%2837846497254%29.jpg", "by": "elisfkc", "lic": "CC BY-SA 2.0", "alt": "Inside Orlando International"}, {"src": "img/ideas/i5-3.jpg", "page": "https://commons.wikimedia.org/wiki/File:Orlando_International_Airport_Intermodal_Terminal_%2852372531065%29.jpg", "by": "elisfkc2", "lic": "CC BY-SA 2.0", "alt": "Orlando International from outside"}, {"src": "img/ideas/i5-4.jpg", "page": "https://commons.wikimedia.org/wiki/File:Terminal_C_at_Orlando_International_Airport.jpg", "by": "Olga Ernst", "lic": "CC BY-SA 4.0", "alt": "Orlando's Terminal C"}, {"src": "img/ideas/i5-5.jpg", "page": "https://commons.wikimedia.org/wiki/File:Terminal_C%2C_Orlando_International_Airport.jpg", "by": "Olga Ernst", "lic": "CC BY-SA 4.0", "alt": "Terminal C hall at Orlando"}]];
+  const P = [
+    {c: '', ph: 'jetblue', t: 'Bring back New York and Boston', who: ['Who to call: an airline already flying New York to Florida'],
+      p: `New York has no nonstop to Daytona Beach anymore. Breeze dropped White Plains in May, and JetBlue left JFK and Boston on September 9 after its daily flights didn’t find enough customers. The pitch: a lighter winter-and-spring schedule that matches when people actually want to come.`,
+      ev: [[B6.pax, 'people flew JetBlue in its first month, December 2025'], [5810, 'people flew to White Plains in 2025'], [0, 'nonstops to the New York area today']],
+      need: 'To make it stronger: ticket data showing how many Volusia County trips go to New York today, including ones that connect or start in Orlando.'},
+    {c: '', ph: 'breeze', t: 'Keep Breeze flying here', who: ['Who to call: Breeze Airways'],
+      p: `All four routes at risk belong to Breeze: Hartford, Providence, Raleigh-Durham and Akron-Canton. Breeze flew just 17 departures from Daytona this September, down from 41 a year earlier. Share month-by-month demand and offer marketing help for Hartford’s return in January 2027.`,
+      ev: [[MX.pax, 'people flew Breeze in 2025'], [MX.share, 'of everyone flying out of DAB', 1, '', '%'], [4, 'Breeze routes at risk']],
+      need: 'To make it stronger: how full each Breeze flight was, from the government’s seat counts.'},
+    {c: 'g', ph: 'avelo', t: 'Help Avelo grow', who: ['Who to call: Avelo Airlines'],
+      p: `Avelo is shrinking elsewhere, but both of its Daytona routes go to bases it decided to keep, New Haven and Wilmington, and its Daytona flights are on sale through April 2027. Ask for a third weekly flight in the spring.`,
+      ev: [[K.avelo2, 'people flew to New Haven and Wilmington in 2025'], [150000, 'Avelo customers at DAB since June 2023, by Avelo’s count'], [K.avelo2_share, 'of everyone flying out of DAB', 1, '', '%']],
+      need: 'To make it stronger: how full Avelo’s Daytona flights are, month by month.'},
+    {c: 'b', ph: 'delta', t: 'Sell the spring rush to Delta and American', who: ['Who to call: Delta', 'Who to call: American'],
+      p: `March to May is when Daytona fills up. Show both airlines how much 2026 grew and ask for bigger planes or an extra flight to Atlanta and Charlotte on the busiest days, plus more race-week flights to Dallas-Fort Worth.`,
+      ev: [[K.peak_MarMay_2026, 'people flew out from March to May 2026'], [K.peak_change_pct, 'more than the same months of 2025', 1, '+', '%'], [K.best_month_pax, 'people in April 2026, the busiest month on our chart']],
+      need: 'To make it stronger: seat counts by month for Atlanta and Charlotte, to prove the spring flights are full.'},
+    {c: 'b', ph: 'orlando', t: 'Find out who drives to Orlando', who: ['For the airport’s own team'],
+      p: `Orlando International is ${D.nearby.MCO} miles away and Orlando Sanford just ${D.nearby.SFB}. Every local who drives there to fly is a traveller DAB could win back. Counting them makes ideas one and four far more convincing.`,
+      ev: [[D.nearby.MCO, 'miles to Orlando International'], [D.nearby.SFB, 'miles to Orlando Sanford'], [K.destinations_now, 'nonstops on sale at DAB today']],
+      need: 'To make it stronger: ticket data by home ZIP code, or a simple survey of local travellers.'},
+  ];
+  document.getElementById('pitches').innerHTML = P.map((x, i) => `<article class="pitch card wp ${x.c}" style="display:grid"><div class="pnum">${i + 1}</div><div>
+    <h2>${esc(x.t)}</h2><div>${x.who.map((w) => `<span class="who">${U.icon(w.startsWith('Who to call') ? 'phone' : 'arrow')}${esc(w.replace('Who to call: ', 'Call '))}</span>`).join('')}</div>
+    <p style="margin:4px 0 0;max-width:80ch">${esc(x.p)}</p>
+    <div class="ev">${x.ev.map(([v, l, d, pre, suf]) => `<div><b data-v="${v}" data-d="${d || 0}" data-pre="${pre || ''}" data-suf="${suf || ''}">${pre || ''}${d ? v.toFixed(d) : nf(v)}${suf || ''}</b><span>${esc(l)}</span></div>`).join('')}</div>
+    <p class="need">${esc(x.need)}</p></div><figure class="pclip rot" data-n="0">${IP[i].map((ph, k) => `<img src="${ph.src}" alt="${esc(ph.alt)}" referrerpolicy="no-referrer" loading="${k ? 'lazy' : 'eager'}" class="${k ? '' : 'on'}">`).join('')}<figcaption>${esc(IP[i][0].alt)}</figcaption></figure></article>`).join('');
+  const stillPhotos = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.pclip.rot').forEach((f, i) => { const imgs = [...f.querySelectorAll('img')], cap = f.querySelector('figcaption'); let n = 0;
+    if (!stillPhotos) setInterval(() => { imgs[n].classList.remove('on'); n = (n + 1) % imgs.length; imgs[n].classList.add('on'); cap.textContent = IP[i][n].alt; }, 3000); });
+  document.getElementById('ipc').innerHTML = IP.flat().map((ph) => `<li><a href="${ph.page}" target="_blank" rel="noopener">${esc(ph.alt)}</a> · ${esc(ph.by)}, ${esc(ph.lic)}</li>`).join('');
+  document.getElementById('tl').innerHTML = D.timeline.map((y) => `<div class="yr"><h3>${y.y}</h3>${y.items.map((it) => `<p class="${it.neg ? 'neg' : ''}"><time>${esc(it.d)}</time>${esc(it.t)}</p>`).join('')}</div>`).join('');
+  document.getElementById('srcs').innerHTML = D.sources.map((s) => `<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join('');
+
+})();
+</script>
+</body>
+</html>

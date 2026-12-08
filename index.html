@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Daytona Beach flies · DAB air service</title>
+<meta name="claude:search" content="An editorial, interactive look at air service from Daytona Beach International Airport (DAB). A soft paper-style 3D map shows every nonstop route with planes and contrails, with headline passenger numbers, photographs, a split-flap departures board, a short film, and charts of monthly travellers and airline shares. Like a travel-magazine feature crossed with an airport dashboard.">
+<meta name="description" content="Where Daytona Beach flies: every nonstop from DAB on a 3D map, how each route is doing, and ideas to keep the airport growing.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="wrap mast-in">
+  <a class="logo-slot" id="logo" href="index.html" aria-label="Daytona Beach air service, home"><span class="wordmark"><b>DAB</b><span>Daytona Beach<small>International Airport</small></span></span></a>
+  <nav class="views" aria-label="Pages"><a href="index.html" aria-current="page">The map</a><a href="routes.html">Route health</a><a href="pitch.html">Ideas for 2027</a></nav>
+  <span class="clock" id="clock" aria-live="off"></span><span class="byline">by <a href="https://www.linkedin.com/in/manvi-sharma01">Manvi Sharma</a></span>
+</div></header>
+<div class="ticker" id="ticker" role="marquee" aria-label="Recent air service news at Daytona Beach"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="jet" viewBox="0 0 60 30"><path d="M4 16h40l10-3c2-.5 3 .5 2 1.5L50 17H8z" fill="currentColor"/><path d="M22 16 34 4h4l-6 12zM22 17l10 9h4l-5-9zM6 16l-3-8h3l5 8z" fill="currentColor"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5" width="3.6" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.9" y="5" width="3.6" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.5 6 8.5 12l6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.2 20.5 12 14l-5.5-1-1.8 2.2H3.2l1.1-3.7L3.2 7.8h1.5L6.5 10l5.5-1L10.2 2.5h2.1L16.4 9h3.4c1 0 1.9.7 1.9 1.6v1.8c0 .9-.9 1.6-1.9 1.6h-3.4l-4.1 6.5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.5 3.5h3.2l1.6 4.3-2.1 1.4a11.5 11.5 0 0 0 6.6 6.6l1.4-2.1 4.3 1.6v3.2a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3.5 5.6a2 2 0 0 1 2-2.1z"/></symbol>
+</svg>
+<div class="backdrop" id="backdrop" aria-hidden="true"><video class="bgv" src="video/bg-pier.mp4" poster="video/bg-pier.jpg" autoplay muted loop playsinline preload="auto"></video></div>
+<div class="wrap" style="position:relative">
+<span class="bgcred">Footage: Brandon’s Travel Guides</span>
+<div class="top">
+<header class="hero">
+  <h1 class="ttl"><span>Where Daytona Beach <em>flies</em></span></h1>
+  <h2 class="lede" id="lede"><b>More people are leaving from Daytona Beach than at any time in the past decade.</b> Yet most of its routes rest on a single airline, and three nonstops quietly slipped away this year.</h2>
+  <p class="dek">Follow each flight path from the shoreline to Atlanta, New England and beyond. Spin the map, ride along with a plane, or tap any route to see how it’s doing and what could keep it flying.</p>
+  <div class="fband" id="fband"></div>
+</header>
+<div class="filters" id="chips" role="group" aria-label="Airline"></div>
+<div class="side-r">
+<section class="showcase" id="showcase" aria-roledescription="carousel" aria-label="The story so far">
+  <div class="sc-top"><span class="sc-eye">The story so far</span><div class="sc-dots" role="group" aria-label="Slide"></div><button class="sc-play" type="button" aria-label="Pause the slideshow"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg></button></div>
+  <div class="sc-track" tabindex="0" aria-label="Headline numbers. Swipe or use the arrows."></div>
+  <div class="sc-foot"><div class="sc-info"><div class="sc-cat"></div><h2 class="sc-name"></h2></div>
+    <div class="sc-nav"><button class="sc-prev" type="button" aria-label="Previous slide"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button><button class="sc-next" type="button" aria-label="Next slide"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+    <p class="sc-note" style="grid-column:1/-1">Passenger counts and airline news, checked December 7, 2026. <a href="pitch.html">Ideas for 2027</a></p></div>
+</section>
+<section class="dcard" aria-labelledby="dcardH">
+  <img class="dart" src="img/dcard.jpg" alt="A family walking along Daytona Beach at sunset" loading="lazy">
+  <div class="dbody">
+    <h2 id="dcardH">Why people fly to Daytona</h2>
+    <ul class="dcal">
+      <li><span>Feb</span><p><b>Daytona 500</b> at the Speedway</p></li>
+      <li><span>Mar</span><p><b>Bike Week</b> fills the town with riders</p></li>
+      <li><span>Mar–May</span><p><b>Spring on the beach</b>, cars on the sand</p></li>
+      <li><span>Oct</span><p><b>Biketoberfest</b>, the autumn sequel</p></li>
+    </ul>
+    <p class="dnote">That calendar is why March to May is the busiest stretch on the charts below.</p>
+  </div>
+</section>
+</div>
+</div>
+<section class="glance" aria-label="The numbers at a glance"><div id="k1"></div><div id="k2"></div><div id="k3"></div><div id="k4"></div></section>
+<section class="motion" aria-label="Daytona in motion">
+  <figure><video src="video/c-race.mp4" poster="video/c-race.jpg" autoplay muted loop playsinline aria-hidden="true"></video><figcaption>Daytona 500 · Feb</figcaption></figure>
+  <figure><video src="video/c-speedway.mp4" poster="video/c-speedway.jpg" autoplay muted loop playsinline aria-hidden="true"></video><figcaption>Speedway nights</figcaption></figure>
+  <figure><video src="video/c-drive.mp4" poster="video/c-drive.jpg" autoplay muted loop playsinline aria-hidden="true"></video><figcaption>Cars on the sand</figcaption></figure>
+  <figure><video src="video/c-bike.mp4" poster="video/c-bike.jpg" autoplay muted loop playsinline aria-hidden="true"></video><figcaption>Bike Week · Mar</figcaption></figure>
+  <figure><video src="video/c-light.mp4" poster="video/c-light.jpg" autoplay muted loop playsinline aria-hidden="true"></video><figcaption>Ponce Inlet</figcaption></figure>
+</section>
+<section class="stagewrap">
+  <aside class="side3d" id="side" aria-label="Routes from Daytona Beach"></aside>
+  <div class="stagebox" id="box">
+    <div class="stage" id="stage" role="img" aria-label="Interactive map showing nonstop routes from Daytona Beach International Airport"></div>
+    <div class="ov tools3d"><button class="btn3d" id="reset3d" type="button">Full view</button><button class="btn3d" id="fl3d" type="button">Zoom to Florida</button><button class="btn3d" id="ride3d" type="button" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg>Ride along</button></div>
+    <div class="ov ridecap" id="ridecap" hidden></div>
+    <div class="ov playbar" role="group" aria-label="Month"><button id="play" type="button" aria-label="Pause"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg></button><output id="monOut">Jan 2024</output><input id="monIn" type="range" min="0" max="31" step="1" value="0" aria-label="Month shown on the DAB column"></div>
+    <div class="ov legend3d"><b>Reading the map</b>
+      <div class="row"><span><i style="background:var(--strong)"></i>Strong</span><span><i style="background:var(--stable)"></i>Stable</span><span><i style="background:var(--watch)"></i>Watch</span><span><i style="background:#d4475f"></i>At risk</span><span><i style="background:transparent;border:1.5px dashed #a39bb0"></i>Gone</span></div>
+      <div class="note">Thicker paths carried more people in 2025, and busier routes have more planes in the air. The blue column over DAB rises and falls with each month’s travellers. Grey dots are nearby airports that tempt locals away; the dashed lemon ring is about an hour’s drive (60 miles).</div></div>
+    <div class="ov hint3d">Drag to look around · scroll to zoom · tap a route</div>
+    <aside class="ov" id="card3d" aria-live="polite"><button class="x" type="button" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button><div id="cardBody"></div></aside>
+  </div>
+</section>
+</div>
+<div class="wrap">
+  <section class="band" style="padding-bottom:0">
+    <div class="board"><div class="bd-top"><h2>Departures · Daytona Beach</h2><span class="clk">AS OF 07 DEC 2026</span><p>Every route flown from DAB in 2025–26, and how each one is holding up. Tap a row to find it on the map.</p></div><div id="board"></div></div>
+  </section>
+  <section class="band two">
+    <div class="card"><h2 id="monH">A busier sky, month by month</h2><p class="sub">People flying out of DAB each month, January 2024 to August 2026. Dark purple bars are 2026. Hover a bar to compare it with a year earlier; tap it to see that month on the map.</p><div id="mon" class="fig" style="min-height:300px"></div>
+      <div class="legend"><span><i style="background:#c3b4dc"></i>2024–2025</span><span><i style="background:#6a4c93"></i>2026</span><span><i style="background:rgba(123,98,163,.08);border:1px solid rgba(123,98,163,.25)"></i>Months JetBlue flew</span></div></div>
+    <div class="card"><h2 id="carH">Who flies Daytona</h2><p class="sub">Share of everyone who flew out in 2025, by the airline flying the plane. Most American flights here are flown by its regional partner, PSA, as American Eagle.</p><div class="rows" id="car"></div></div>
+  </section>
+  <footer>
+    <p>Made by Manvi Sharma as an independent look at air service at Daytona Beach International Airport (DAB). Not affiliated with or endorsed by the airport or any airline. Passenger numbers count people flying out of DAB on scheduled flights (U.S. DOT T-100 data, as published by DWU Consulting). Route news is from airlines and local reporting, checked December 7, 2026.</p>
+    <p>Route health is an early-warning screen, not a forecast; seat and fare data would sharpen it. Video footage of Daytona from Brandon’s Travel Guides; photos from Wikimedia Commons, credited below. <a href="https://www.linkedin.com/in/manvi-sharma01">LinkedIn</a></p>
+    <details><summary>Sources</summary><ul class="src" id="srcs"></ul></details>
+    <details><summary>Photo credits</summary><ul class="src" id="phc"></ul></details>
+  </footer>
+</div>
+<div id="tip" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script>
+// real Daytona video behind the title, the news ticker and the local clock
+(() => { const U = window.DU; U.ticker(document.getElementById('ticker')); U.clock(document.getElementById('clock')); })();
+</script>
+<script src="js/lib/d3.min.js"></script>
+<script type="importmap">{"imports":{"three":"./js/lib/three.module.js","three/addons/":"./js/lib/addons/"}}</script>
+<script type="module">
+// the story card runs on its own, so it shows even if the 3D map cannot start
+import {initShowcase} from './js/showcase.js';
+try { initShowcase(document.getElementById('showcase'), window.DU.D); } catch (err) { console.error('Showcase failed', err); }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import {reduce} from './js/stage.js';
+import {buildMap} from './js/map3d.js';
+const U = window.DU, D = U.D, K = D.kpi;
+U.flightBand(document.getElementById('fband'), ['DAB → Atlanta · Delta', 'DAB → Charlotte · American', 'DAB → New Haven · Avelo']);
+document.getElementById('phc').innerHTML = U.credits();
+let air = U.getAir();
+const ROUTES = D.routes, live = (r) => r.level !== 'Lost';
+const AIR_SHARE = {Delta: 54.5, American: 24.2, Breeze: 9.5, Avelo: 9.1, JetBlue: 1.8};
+document.getElementById('srcs').innerHTML = D.sources.map((s) => `<li><a href="${U.esc(s.u)}" target="_blank" rel="noopener">${U.esc(s.t)}</a></li>`).join('');
+
+// ---------- header, tiles ----------
+function header() {
+  const rs = ROUTES.filter(U.inAir(air)), on = rs.filter(live), lost = rs.filter((r) => !live(r));
+  const warn = on.filter((r) => r.level === 'Watch' || r.level === 'At risk'), risk = on.filter((r) => r.level === 'At risk');
+  const nm = (r) => r.city.replace('New York JFK', 'JFK');
+  const list = (a) => (a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1));
+  U.kpi(document.getElementById('k1'), {value: U.nf(K.ytd2026), spark: D.monthly.slice(-20).map((m) => m.pax), sparkLabel: 'People flying out each month, January 2025 to August 2026',
+    text: `people flew out of Daytona Beach from January to August 2026, <span class="hl">${K.ytd_change_pct}% more</span> than the same months a year earlier.`});
+  U.kpi(document.getElementById('k2'), {value: air ? AIR_SHARE[air] : K.delta_share_2025, unit: '%',
+    text: air ? (air === 'American' ? 'of 2025’s travellers flew American, almost all of them on its regional partner, American Eagle.' : air === 'JetBlue' ? 'of 2025’s travellers flew JetBlue, all in December after it came back on the 4th.' : `of 2025’s travellers flew ${air}. Delta carried ${K.delta_share_2025}%.`)
+      : `of everyone flying out in 2025 was on Delta. Atlanta and Charlotte alone carry <b>${K.top2_share}%</b>.`});
+  U.kpi(document.getElementById('k3'), {value: on.length,
+    text: `${on.length === 1 ? 'place' : 'places'} you can still fly nonstop${air ? ' on ' + air : ''}.${lost.length ? ` ${list(lost.map(nm))} ${lost.length === 1 ? 'was' : 'were'} lost in 2026.` : ' None were lost in 2026.'}`});
+  U.kpi(document.getElementById('k4'), {value: warn.length,
+    text: warn.length ? `${warn.length === 1 ? 'route needs' : 'routes need'} attention${air ? ' on ' + air : ''}: ${risk.length} at risk and ${warn.length - risk.length} worth watching.` : `routes need attention${air ? ' on ' + air : ''}. Everything still flying looks healthy.`});
+}
+
+// ---------- 3D map ----------
+const monOut = document.getElementById('monOut'), monIn = document.getElementById('monIn');
+await Promise.race([document.fonts.load("700 40px 'Plus Jakarta Sans'"), new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
+// if this browser can't draw 3D, the rest of the page still works and the map says why
+const noop = new Proxy(function () {}, {get: (t, k) => (k === Symbol.toPrimitive ? () => 0 : noop), apply: () => noop});
+let M;
+try { M = buildMap(document.getElementById('stage'), {D, U, onMonth: (i, m) => { monOut.textContent = `${U.mLabel(m.m, true)} · ${U.nf(m.pax)}`; monIn.value = i; }}); }
+catch (err) { console.error('3D map failed', err); M = noop; document.getElementById('stage').innerHTML = '<p class="nogl">The 3D map needs WebGL, which this browser has turned off. Everything else on the page still works.</p>'; }
+const {S, DAB} = M;
+const play = document.getElementById('play');
+const setPlay = (p) => { M.setPlaying(p); play.innerHTML = U.icon(p ? 'pause' : 'play'); play.setAttribute('aria-label', p ? 'Pause the planes' : 'Play the planes'); };
+setPlay(M.playing); play.onclick = () => setPlay(!M.playing);
+monIn.oninput = (e) => { M.setMonth(+e.target.value); M.resetMonthTimer(); };
+M.setMonth(D.monthly.length - 1, true);
+
+// ride along
+const rideBtn = document.getElementById('ride3d'), rideCap = document.getElementById('ridecap');
+function stopRide() { if (!M.riding) return; M.stopRide(); M.showNearLabels(true); M.showColumn(true); rideBtn.setAttribute('aria-pressed', 'false'); rideCap.hidden = true; }
+function startRide(r) {
+  closeCard(); setPlay(true);
+  const rr = M.ride(r); M.showNearLabels(false); M.showColumn(false); rideBtn.setAttribute('aria-pressed', 'true');
+  rideCap.textContent = `Flying Daytona Beach ⇄ ${rr.city} with ${rr.airline} · press Esc or Full view to land`; rideCap.hidden = false;
+}
+rideBtn.onclick = () => (M.riding ? (stopRide(), S.reset()) : startRide(air ? ROUTES.find((r) => r.airline === air && live(r)) : ROUTES[0]));
+
+// cards, list, picking
+const card = document.getElementById('card3d'), cardBody = document.getElementById('cardBody');
+function dabCard() {
+  const a = D.annual, y25 = a.find((x) => x.y === 2025).pax, y24 = a.find((x) => x.y === 2024).pax, y19 = a.find((x) => x.y === 2019).pax;
+  return `${U.photo('aerial', 'cph', 'Daytona Beach International Airport next to Daytona International Speedway, from the air')}<div class="ctag">The airport</div><h3>Daytona Beach International <span class="code">DAB</span></h3>
+    <p class="csub">Right next to the Speedway in Volusia County, Florida · ${K.destinations_now} nonstops on sale in December 2026</p>
+    <div class="cgrid"><div><b>${U.nf(y25)}</b><span>People who flew out in 2025</span></div><div><b class="up">${U.sg((y25 / y24 - 1) * 100)}%</b><span>Compared with 2024</span></div>
+    <div><b class="up">${U.sg((y25 / y19 - 1) * 100)}%</b><span>Compared with 2019</span></div><div><b>${U.nf(K.best_month_pax)}</b><span>Busiest month: April 2026</span></div></div>
+    <p class="ctext">Busy and getting busier, but lopsided: Atlanta and Charlotte carry ${K.top2_share}% of everyone, and Orlando International, ${D.nearby.MCO} miles away, offers far more nonstops.</p>
+    <p class="ask"><b>The big question:</b> which routes to protect, which to win back, and which airline to call next. See the <a href="pitch.html">ideas for 2027</a>.</p>`;
+}
+function nearCard(p) {
+  const name = {MCO: 'Orlando International', SFB: 'Orlando Sanford International', JAX: 'Jacksonville International'}[p.code];
+  return `${p.code === 'MCO' ? U.photo('orlando', 'cph', 'Orlando International Airport from the air') : ''}<div class="ctag">The competition next door</div><h3>${U.esc(name)} <span class="code">${p.code}</span></h3><p class="csub">${p.mi} miles from Daytona Beach as the crow flies</p>
+    <p class="ctext">Plenty of locals drive here instead, for more nonstops and often cheaper fares. Airports call this “leakage”: trips that start in Volusia County but fly from somewhere else.</p>
+    <p class="ask"><b>Next move for DAB:</b> measure it with ticket data, then show airlines how many local travellers drive past their own airport.</p>`;
+}
+function open(p) {
+  stopRide();
+  cardBody.innerHTML = p.kind === 'route' ? U.routeCard(p.r) + (live(p.r) ? `<p style="margin:12px 0 0"><button class="btn3d" type="button" data-ride="${p.r.dest}">${U.icon('plane')}Fly this route</button></p>` : '') : p.kind === 'dab' ? dabCard() : nearCard(p);
+  card.classList.add('open');
+  const rb = cardBody.querySelector('[data-ride]'); if (rb) rb.onclick = () => startRide(p.r);
+  document.querySelectorAll('#side li[data-k]').forEach((li) => li.classList.toggle('hi', p.kind === 'route' ? li.dataset.k === p.r.dest : p.kind === 'dab' && li.dataset.k === 'DAB'));
+  if (p.kind === 'route') M.flyRoute(p.r); else if (p.kind === 'dab') M.flyDab(); else M.flyNear(p.code);
+}
+function closeCard() { card.classList.remove('open'); document.querySelectorAll('#side li.hi').forEach((li) => li.classList.remove('hi')); }
+card.querySelector('.x').onclick = () => { closeCard(); S.reset(); };
+document.getElementById('reset3d').onclick = () => { stopRide(); closeCard(); S.reset(); };
+document.getElementById('fl3d').onclick = () => { stopRide(); closeCard(); M.flyFlorida(); };
+addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (M.riding) { stopRide(); S.reset(); } closeCard(); } });
+S.onPick = (p) => { if (p) open(p); else closeCard(); };
+S.onHover = (p, e) => {
+  if (!p) return U.hideTip();
+  if (p.kind === 'route') U.showTip(e, `<b>Daytona Beach → ${U.esc(p.r.city)}</b><br>${U.esc(p.r.airline)} · ${p.r.level === 'Lost' ? 'gone in 2026' : U.esc(p.r.level.toLowerCase())} · ${U.esc(U.paxLine(p.r))}`);
+  else if (p.kind === 'dab') { const m = D.monthly[M.month]; U.showTip(e, `<b>Daytona Beach (DAB)</b><br>${U.nf(m.pax)} people flew out in ${U.mLabel(m.m, true)}`); }
+  else U.showTip(e, `<b>${p.code} · ${p.mi} miles away</b><br>Competes for the same travellers`);
+};
+function side() {
+  const el = document.getElementById('side'), rs = ROUTES.filter(U.inAir(air));
+  el.innerHTML = `<h3>Where you can fly from DAB</h3><p class="pm">${rs.filter(live).length} routes on sale and ${rs.filter((r) => !live(r)).length} lost this year${air ? ' · ' + U.esc(air) : ''}. Healthiest first; tap one to fly there.</p>
+    <ul class="plist">${U.LEVELS.map((lv) => { const g = rs.filter((r) => r.level === lv).sort((a, b) => (b.pax2025 || 0) - (a.pax2025 || 0)); if (!g.length) return '';
+      return `<li class="sec">${lv === 'Lost' ? 'Lost in 2026' : U.esc(lv)} · ${g.length}</li>` + g.map((r) => `<li data-k="${r.dest}" tabindex="0"><span>${U.esc(r.city)}<small>${U.esc(r.airline)} · ${r.pax2025 ? U.nf(r.pax2025) + ' flew it in 2025' : U.esc(r.schedule)}</small></span><span class="pill ${U.pillCls(r.level)}">${r.level === 'Lost' ? 'Gone' : U.esc(r.level)}</span></li>`).join(''); }).join('')}
+    <li class="sec">The airport</li><li data-k="DAB" tabindex="0"><span>Daytona Beach International<small>${U.nf(D.annual.at(-1).pax)} people flew out in 2025</small></span><span class="pill dab">Home base</span></li></ul>`;
+  el.querySelectorAll('li[data-k]').forEach((li) => {
+    const go = () => (li.dataset.k === 'DAB' ? open({kind: 'dab'}) : open({kind: 'route', r: ROUTES.find((r) => r.dest === li.dataset.k)}));
+    li.onclick = go; li.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } };
+  });
+}
+
+// ---------- tour video chapters ----------
+
+// ---------- 2D charts ----------
+function monthly() {
+  const el = document.getElementById('mon'), W = el.clientWidth, H = 300, m = {t: 40, r: 8, b: 26, l: 44};
+  const data = D.monthly, yo = new Map(D.yoy.map((d) => [d.m, d]));
+  const x = d3.scaleBand(data.map((d) => d.m), [m.l, W - m.r]).padding(0.18), y = d3.scaleLinear([0, d3.max(data, (d) => d.pax) * 1.08], [H - m.b, m.t]).nice();
+  const best = data.reduce((a, b) => (b.pax > a.pax ? b : a));
+  document.getElementById('monH').textContent = `${U.mLabel(best.m, true)} was the busiest month on this chart: ${U.nf(best.pax)} people flew out`;
+  const svg = d3.select(el).selectAll('svg').data([0]).join('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `Monthly departing passengers, January 2024 to August 2026, peaking at ${U.nf(best.pax)} in ${U.mLabel(best.m, true)}`);
+  svg.selectAll('*').remove();
+  const j0 = x('2025-12');
+  svg.append('rect').attr('x', j0 - 2).attr('y', 4).attr('width', W - m.r - j0 + 2).attr('height', H - m.b - 4).attr('fill', 'rgba(123,98,163,.06)').attr('stroke', 'rgba(123,98,163,.18)').attr('rx', 6);
+  y.ticks(4).forEach((t) => { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).attr('stroke', '#ddd2c2'); svg.append('text').attr('class', 'ax').attr('x', m.l - 6).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').text(t >= 1000 ? t / 1000 + 'k' : t); });
+  svg.append('g').selectAll('rect').data(data).join('rect').attr('x', (d) => x(d.m)).attr('width', x.bandwidth()).attr('rx', 2)
+    .attr('fill', (d) => (d.m.startsWith('2026') ? '#6a4c93' : '#c3b4dc')).attr('opacity', (d) => (d.m.startsWith('2026') ? 1 : 0.85))
+    .attr('y', H - m.b).attr('height', 0)
+    .transition().duration(reduce ? 0 : 700).delay((d, i) => (reduce ? 0 : i * 18)).attr('y', (d) => y(d.pax)).attr('height', (d) => H - m.b - y(d.pax));
+  data.forEach((d) => { if (d.m.endsWith('-01')) svg.append('text').attr('class', 'ax').attr('x', x(d.m)).attr('y', H - 8).text(d.m.slice(0, 4)); });
+  const bx = x(best.m) + x.bandwidth() / 2;
+  if (W > 420) U.note(svg, {x: bx - 2, y: y(best.pax) - 4, tx: bx - 70, ty: 18, text: `${U.mLabel(best.m, true)}: ${U.nf(best.pax)}`, anchor: 'end', bend: -0.3});
+  if (W > 560) U.note(svg, {x: j0 + x.bandwidth() * 1.2, y: y(data.find((d) => d.m === '2025-12').pax) - 6, tx: j0 - 150, ty: 40, text: 'JetBlue’s nine months', anchor: 'start', bend: 0.25});
+  svg.append('g').selectAll('rect').data(data).join('rect').attr('x', (d) => x(d.m) - x.step() * 0.09).attr('width', x.step()).attr('y', m.t).attr('height', H - m.b - m.t).attr('fill', 'transparent')
+    .on('pointermove', (e, d) => { const v = yo.get(d.m); U.showTip(e, `<b>${U.mLabel(d.m, true)}</b><br>${U.nf(d.pax)} people flew out${v ? `<br>${Math.abs(v.chg)}% ${v.chg >= 0 ? 'more' : 'fewer'} than ${U.mLabel(v.m.replace(/^\d{4}/, (yy) => yy - 1), true)}` : ''}<br><small>Click to see it on the map</small>`); })
+    .on('pointerleave', U.hideTip)
+    .on('click', (e, d) => { M.setMonth(data.indexOf(d)); setPlay(false); document.getElementById('box').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'}); });
+}
+function carriers() {
+  const mx = d3.max(D.carriers, (c) => c.share);
+  document.getElementById('car').innerHTML = D.carriers.map((c, i) => {
+    const al = c.code === 'DL' ? 'Delta' : c.code === 'OH' || c.code === 'AA' ? 'American' : c.code === 'MX' ? 'Breeze' : c.code === 'XP' ? 'Avelo' : c.code === 'B6' ? 'JetBlue' : '';
+    const dim = air && al !== air;
+    return `<div class="lr wt" style="${dim ? 'opacity:.35' : ''}">${al ? U.photo(U.AL_PHOTO[al], 'thumb') : '<span class="thumb ph0"></span>'}<span>${U.esc(c.name)}<small>${U.nf(c.pax)} people${c.code === 'B6' ? ' · December only' : ''}</small></span>
+      <span class="lt"><span class="bar" style="width:${(c.share / mx) * 100}%;animation-delay:${i * 70}ms;background:${c.code === 'B6' ? '#a39bb0' : c.code === 'DL' ? '#6a4c93' : '#c3b4dc'}"></span></span><span class="lv">${c.share}%</span></div>`;
+  }).join('');
+}
+
+// ---------- postcards and departures board ----------
+
+function goRoute(r) { open({kind: 'route', r}); document.getElementById('box').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'}); }
+U.board(document.getElementById('board'), [...ROUTES].sort((a, b) => U.LEVELS.indexOf(a.level) - U.LEVELS.indexOf(b.level) || (b.pax2025 || 0) - (a.pax2025 || 0)), goRoute);
+
+function all() { header(); side(); M.applyAir(air); carriers(); }
+U.chips(document.getElementById('chips'), (a) => { air = a; stopRide(); closeCard(); all(); });
+all(); monthly();
+let rw = 0; new ResizeObserver(() => { const w = document.getElementById('mon').clientWidth; if (w !== rw) { rw = w; monthly(); } }).observe(document.getElementById('mon'));
+document.body.classList.add('ready');
+</script>
+</body>
+</html>
